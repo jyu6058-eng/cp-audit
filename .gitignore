@@ -1,0 +1,11 @@
+# Keep practice data and local reports private.
+*.json
+*.txt
+*.log
+*.tsv
+*.zip
+*.vmdk
+*.ova
+*.iso
+.cp-audit/
+__pycache__/
