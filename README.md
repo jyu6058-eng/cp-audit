@@ -1,5 +1,9 @@
 # CP Audit 1.2 · Automatic README checks
 
+> **Newer scripts:** for practice, use [cyberpatriot-script-tests](https://github.com/jyu6058-eng/cyberpatriot-script-tests) instead.
+> It has tested Linux (Mint 21, Debian 12, Ubuntu 22.04 and 24.04) and FreeBSD 14 scripts. This repository is an older, separate version
+> without those fixes. **Practice only**: the CyberPatriot rules do not allow AI-made scripts in competition rounds.
+
 **Copy `cp-audit.sh` into the practice VM.** On a live guest, one command discovers the local scenario, compares the three lists it can identify and runs the host audit. No prompts, account lists or package installation steps are required to start. The default run makes no hardening changes.
 
 | Guest | Command from the directory holding the file |
